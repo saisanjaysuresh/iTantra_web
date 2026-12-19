@@ -1,0 +1,21 @@
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+
+# Generated local Firebase browser config (created from .env)
+public/firebase-config.js
+
+# Firebase local cache & debug logs
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+firestore-debug.log
+ui-debug.log
+
+# Dependencies & OS/editor clutter
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

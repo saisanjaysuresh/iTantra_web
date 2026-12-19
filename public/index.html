@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#040812" />
+  <meta name="description"
+    content="iTantra — Offline multilingual walkie-talkie for Android. Speak, transcribe on-device, share compact text over Bluetooth or Wi-Fi Direct, and listen via local TTS with zero internet." />
+  <title>iTantra — Speak. Share. Stay Connected.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Malayalam:wght@400;600&family=Noto+Sans+Oriya:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-orb bg-orb--top" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--mid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--bottom" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="iTantra Home">
+        <svg class="brand__mark" viewBox="0 0 40 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoGrad" x1="6" y1="2" x2="34" y2="42" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22D3EE" />
+              <stop offset="100%" stop-color="#1D7BFF" />
+            </linearGradient>
+          </defs>
+          <path d="M8 11.5C15.2 4.8 24.8 4.8 32 11.5" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round"
+            opacity="0.92" />
+          <path d="M12.5 16.5C16.8 12.6 23.2 12.6 27.5 16.5" stroke="url(#logoGrad)" stroke-width="3.2"
+            stroke-linecap="round" />
+          <circle cx="20" cy="21" r="3.1" fill="#22D3EE" />
+          <rect x="16.8" y="26.5" width="6.4" height="14" rx="3.2" fill="url(#logoGrad)" />
+        </svg>
+        <span class="brand__text">iTantra</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#preview">Live Preview</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#languages">Languages</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#download" class="btn btn--primary btn--sm js-download-trigger">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download APK</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#features">Features</a>
+      <a href="#preview">Live Preview</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#languages">Languages</a>
+      <a href="#download" class="btn btn--primary btn--full js-download-trigger">Download APK</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Scroll-Driven 3D Hero Section -->
+    <section class="hero-scroll-stage" id="heroScrollStage">
+      <div class="hero hero-sticky" id="heroSticky">
+        <div class="container hero__grid">
+          <div class="hero__content" id="heroContent">
+          <h1 class="hero__title">
+            <span class="hero__i">i</span>Tantra
+          </h1>
+          <p class="hero__tagline">Speak. Share. Stay Connected.</p>
+          <p class="hero__lead">
+            An offline multilingual walkie-talkie for Android. Press to speak in your language—on-device AI converts
+            speech to compact text, sends it over <strong>Bluetooth</strong> or <strong>Wi-Fi Direct</strong>, and
+            speaks it aloud locally with <strong>zero internet</strong>.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#download" class="btn btn--primary btn--lg js-download-trigger">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download APK</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#preview" class="btn btn--glass btn--lg">
+              <span>Try Live Preview</span>
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <span class="meta-pill">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+                <line x1="2" y1="2" x2="22" y2="22" />
+              </svg>
+              No Cloud / No Internet
+            </span>
+            <span class="meta-pill">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              10+ Indian Languages Target
+            </span>
+            <span class="meta-pill">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <line x1="9" y1="1" x2="9" y2="4" />
+                <line x1="15" y1="1" x2="15" y2="4" />
+                <line x1="9" y1="20" x2="9" y2="23" />
+                <line x1="15" y1="20" x2="15" y2="23" />
+                <line x1="20" y1="9" x2="23" y2="9" />
+                <line x1="20" y1="14" x2="23" y2="14" />
+                <line x1="1" y1="9" x2="4" y2="9" />
+                <line x1="1" y1="14" x2="4" y2="14" />
+              </svg>
+              On-Device STT &amp; TTS
+            </span>
+          </div>
+        </div>
+
+        <!-- True 3D Android Phone Showcase (Scroll-Driven) -->
+        <div class="hero__visual" aria-label="iTantra 3D Android application preview">
+          <div class="hero-halo" id="heroHalo" aria-hidden="true"></div>
+          <div class="phone-anchor" id="phoneAnchor">
+            <div class="phone-stage" id="phoneStage">
+              <div class="phone-3d" id="heroPhone3d">
+              <!-- Back Face -->
+              <div class="phone-face phone-face--back" aria-hidden="true">
+                <div class="rear-cameras">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="rear-brand">
+                  <svg viewBox="0 0 40 44" width="30" height="33" fill="none">
+                    <path d="M8 11.5C15.2 4.8 24.8 4.8 32 11.5" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"
+                      opacity="0.65" />
+                    <path d="M12.5 16.5C16.8 12.6 23.2 12.6 27.5 16.5" stroke="#22D3EE" stroke-width="3"
+                      stroke-linecap="round" opacity="0.8" />
+                    <circle cx="20" cy="21" r="2.9" fill="#22D3EE" opacity="0.85" />
+                    <rect x="17" y="26.5" width="6" height="13" rx="3" fill="#1D7BFF" opacity="0.8" />
+                  </svg>
+                  <span>iTantra</span>
+                </div>
+              </div>
+
+              <!-- 3D Hardware Edges -->
+              <div class="phone-edge phone-edge--right" aria-hidden="true">
+                <span class="hw-btn hw-btn--vol-up"></span>
+                <span class="hw-btn hw-btn--vol-down"></span>
+                <span class="hw-btn hw-btn--power"></span>
+              </div>
+              <div class="phone-edge phone-edge--left" aria-hidden="true"></div>
+              <div class="phone-edge phone-edge--top" aria-hidden="true"></div>
+              <div class="phone-edge phone-edge--bottom" aria-hidden="true">
+                <span class="hw-grille"></span>
+                <span class="hw-usbc"></span>
+                <span class="hw-grille"></span>
+              </div>
+
+              <!-- Front Face -->
+              <div class="phone-face phone-face--front">
+                <div class="phone-punch" aria-hidden="true"></div>
+                <div class="phone-screen phone-screen--hero phone-screen--scrollport" id="heroScreenScroll">
+                  <div class="hero-screen-track" id="heroScreenTrack">
+                    <!-- App View 1: Live Walkie-Talkie PTT -->
+                    <div class="hero-app-panel">
+                      <div class="app-topbar">
+                        <div class="app-brand">
+                          <svg viewBox="0 0 40 44" width="17" height="19" fill="none" aria-hidden="true">
+                            <path d="M8 11.5C15.2 4.8 24.8 4.8 32 11.5" stroke="#22D3EE" stroke-width="3.4"
+                              stroke-linecap="round" />
+                            <path d="M12.5 16.5C16.8 12.6 23.2 12.6 27.5 16.5" stroke="#22D3EE" stroke-width="3.4"
+                              stroke-linecap="round" />
+                            <circle cx="20" cy="21" r="3.1" fill="#22D3EE" />
+                            <rect x="16.8" y="26.5" width="6.4" height="14" rx="3.2" fill="#1D7BFF" />
+                          </svg>
+                          <span>iTantra</span>
+                        </div>
+                        <div class="app-transport-icons">
+                          <span class="mini-icon" title="Bluetooth">
+                            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                              <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5" />
+                            </svg>
+                          </span>
+                          <span class="mini-icon mini-icon--active" title="Wi-Fi Direct active">
+                            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                              <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                              <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                              <line x1="12" y1="20" x2="12.01" y2="20" />
+                            </svg>
+                          </span>
+                        </div>
+                      </div>
+
+                      <div class="app-conn-pill">
+                        <span class="status-dot status-dot--live"></span>
+                        <span>Wi-Fi Direct</span>
+                        <span class="sep">|</span>
+                        <span class="sig-bars sig-bars--4" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                        <span>Est. 92%</span>
+                        <span class="sep">|</span>
+                        <span class="badge-green">Strong</span>
+                      </div>
+
+                      <div class="app-mode-switch app-mode-switch--static">
+                        <span class="active">Walkie-Talkie</span>
+                        <span>Full-Duplex</span>
+                      </div>
+
+                      <div class="app-peers">
+                        <div class="peer">
+                          <span class="peer__avatar peer__avatar--a">D</span>
+                          <span class="peer__name">Dhanush</span>
+                          <span class="peer__sig">Est. 88%</span>
+                        </div>
+                        <div class="peer peer--speaking">
+                          <span class="peer__avatar peer__avatar--b">A</span>
+                          <span class="peer__name">Arjun</span>
+                          <span class="peer__badge">Speaking</span>
+                        </div>
+                        <div class="peer">
+                          <span class="peer__avatar peer__avatar--c">L</span>
+                          <span class="peer__name">Laksh</span>
+                          <span class="peer__sig peer__sig--amber">Est. 76%</span>
+                        </div>
+                      </div>
+
+                      <div class="hero-ptt-stage">
+                        <div class="wave wave--left" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="ptt-ring ptt-ring--hero">
+                          <div class="ptt-btn ptt-btn--hero">
+                            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                              <line x1="12" y1="19" x2="12" y2="23" />
+                              <line x1="8" y1="23" x2="16" y2="23" />
+                            </svg>
+                            <strong>PUSH TO TALK</strong>
+                            <small>Hold to speak</small>
+                          </div>
+                        </div>
+                        <div class="wave wave--right" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i>
+                        </div>
+                      </div>
+
+                      <div class="hero-transcript">
+                        <div class="tx-line tx-line--active">
+                          <span class="tx-sender tx-sender--teal">Arjun &middot; Telugu</span>
+                          <span class="tx-text" lang="te">నమస్కారం మిత్రులారా!</span>
+                        </div>
+                        <div class="tx-line">
+                          <span class="tx-sender tx-sender--blue">Dhanush &middot; English</span>
+                          <span class="tx-text">Hello everyone!</span>
+                        </div>
+                      </div>
+
+                      <div class="app-footer-bar">
+                        <span class="conn-summary"><span class="status-dot status-dot--live"></span>Connected &middot;
+                          3</span>
+                        <span class="sos-pill">SOS Alert</span>
+                      </div>
+                    </div>
+
+                    <!-- App View 2: Live Multilingual Transcript & Local TTS -->
+                    <div class="hero-app-panel">
+                      <div class="panel-header">
+                        <span class="panel-tag">Live Transcript &middot; Local TTS</span>
+                        <span class="badge-green">Offline</span>
+                      </div>
+                      <div class="hero-scroll-feed">
+                        <div class="tx-line tx-line--active">
+                          <div class="tx-meta">
+                            <span class="tx-sender tx-sender--teal">Arjun &middot; Telugu</span>
+                            <span class="tx-status tx-status--tts">TTS playing</span>
+                          </div>
+                          <span class="tx-text" lang="te">నమస్కారం! అందరూ సురక్షితంగా ఉన్నారా?</span>
+                        </div>
+                        <div class="tx-line">
+                          <div class="tx-meta">
+                            <span class="tx-sender tx-sender--blue">Meera &middot; Hindi</span>
+                            <span class="tx-status">ACK &middot; TTS done</span>
+                          </div>
+                          <span class="tx-text" lang="hi">हाँ, हम मुख्य द्वार पर सुरक्षित हैं।</span>
+                        </div>
+                        <div class="tx-line">
+                          <div class="tx-meta">
+                            <span class="tx-sender tx-sender--amber">Laksh &middot; Telugu</span>
+                            <span class="tx-status">ACK &middot; TTS done</span>
+                          </div>
+                          <span class="tx-text" lang="te">ఇక్కడ ఇంటర్నెట్ లేకుండానే పనిచేస్తోంది!</span>
+                        </div>
+                        <div class="tx-line">
+                          <div class="tx-meta">
+                            <span class="tx-sender tx-sender--blue">Dhanush &middot; English</span>
+                            <span class="tx-status">ACK &middot; Ordered #14</span>
+                          </div>
+                          <span class="tx-text">Compact text packet verified.</span>
+                        </div>
+                      </div>
+                      <div class="floor-banner is-locked">
+                        <span>Floor Control &middot; One speaker at a time</span>
+                      </div>
+                      <div class="mini-stats">
+                        <div class="mini-stat"><strong>No Cloud</strong><small>On-device AI</small></div>
+                        <div class="mini-stat"><strong>Text Only</strong><small>Low bandwidth</small></div>
+                      </div>
+                    </div>
+
+                    <!-- App View 3: Radial Discovery & Emergency SOS -->
+                    <div class="hero-app-panel">
+                      <div class="panel-header">
+                        <span class="panel-tag">Nearby Device Discovery</span>
+                        <span class="badge-green">Scanning</span>
+                      </div>
+                      <div class="radar radar--mini">
+                        <div class="radar__ring radar__ring--1"></div>
+                        <div class="radar__ring radar__ring--2"></div>
+                        <div class="radar__ring radar__ring--3"></div>
+                        <div class="radar__sweep"></div>
+                        <div class="radar__center">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="2" />
+                            <path d="M16.24 7.76a6 6 0 0 1 0 8.49" />
+                            <path d="M7.76 16.24a6 6 0 0 1 0-8.49" />
+                          </svg>
+                          <span>Radar</span>
+                        </div>
+                        <span class="radar-node radar-node--1"><span
+                            class="radar-node__dot radar-node__dot--connected"></span><strong>Arjun</strong></span>
+                        <span class="radar-node radar-node--2"><span
+                            class="radar-node__dot"></span><strong>Meera</strong></span>
+                        <span class="radar-node radar-node--3"><span
+                            class="radar-node__dot radar-node__dot--amber"></span><strong>Dhanush</strong></span>
+                      </div>
+                      <div class="sos-banner sos-banner--static">
+                        <div>
+                          <strong>SOS EMERGENCY ALERT</strong>
+                          <small>Priority delivery &middot; Max-volume notice</small>
+                        </div>
+                      </div>
+                      <div class="app-footer-bar">
+                        <span class="conn-summary"><span class="status-dot status-dot--live"></span>Consent
+                          Pairing</span>
+                        <span class="badge-green">BT / Wi-Fi Direct</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- All APK Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Everything inside the APK</span>
+          <h2 class="section-title">Powerful Offline Features</h2>
+          <p class="section-sub">Every core capability built into the iTantra Android app—engineered to stay fast,
+            minimal, and independent of mobile data or Wi-Fi internet.</p>
+        </div>
+
+        <div class="bento">
+          <!-- 1. SPOTLIGHT (7 cols): Local Offline AI (STT + TTS) -->
+          <article class="bento-card bento-card--ai bento-span-7">
+            <div class="bento-visual bento-visual--ai" aria-hidden="true">
+              <div class="ai-stage">
+                <div class="ai-chip">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+                  <span class="ai-bars"><i></i><i></i><i></i><i></i><i></i></span>
+                </div>
+                <span class="ai-arrow">&rarr;</span>
+                <div class="ai-text-bubble">
+                  <small>On-device STT &middot; te</small>
+                  <strong lang="te">నమస్కారం!</strong>
+                </div>
+                <span class="ai-arrow">&rarr;</span>
+                <div class="ai-chip ai-chip--teal">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <span>Local TTS</span>
+                </div>
+              </div>
+              <span class="bento-float-tag">Zero Cloud &middot; Zero Internet</span>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Core Engine</span>
+              <h3>Local Offline AI (STT + TTS)</h3>
+              <p>Runs VAD speech segmentation, speech-to-text, language detection, and original-language voice playback right on the phone—no cloud APIs at runtime.</p>
+            </div>
+          </article>
+
+          <!-- 2. RADAR (5 cols): Radial Device Discovery -->
+          <article class="bento-card bento-card--radar bento-span-5">
+            <div class="bento-visual bento-visual--radar" aria-hidden="true">
+              <div class="mini-radar">
+                <span class="mr-ring mr-ring--1"></span>
+                <span class="mr-ring mr-ring--2"></span>
+                <span class="mr-sweep"></span>
+                <span class="mr-core"></span>
+                <span class="mr-dot mr-dot--1"><em>Arjun</em></span>
+                <span class="mr-dot mr-dot--2"><em>Dhanush</em></span>
+                <span class="mr-dot mr-dot--3"><em>Meera</em></span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Discovery</span>
+              <h3>Radial Device Discovery</h3>
+              <p>Spot nearby Android phones orbiting a live radar with clear scanning, available, pairing, and connected states.</p>
+            </div>
+          </article>
+
+          <!-- 3. PTT (4 cols): Push-to-Talk Walkie-Talkie -->
+          <article class="bento-card bento-card--ptt bento-span-4">
+            <div class="bento-visual bento-visual--center" aria-hidden="true">
+              <div class="mini-ptt">
+                <span class="mini-ptt__ring"></span>
+                <span class="mini-ptt__core">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+                </span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Half-Duplex</span>
+              <h3>Push-to-Talk</h3>
+              <p>One bold circular button—hold to speak, release to transcribe and send with live delivery states.</p>
+            </div>
+          </article>
+
+          <!-- 4. DUAL LINK (4 cols): Bluetooth & Wi-Fi Direct -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-visual bento-visual--center" aria-hidden="true">
+              <div class="dual-link">
+                <span class="link-badge">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/></svg>
+                  Bluetooth
+                </span>
+                <span class="link-badge link-badge--active">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+                  Wi-Fi Direct
+                </span>
+              </div>
+              <div class="signal-strip">
+                <span class="sig-bars sig-bars--4"><i></i><i></i><i></i><i></i></span>
+                <small>Estimated peer link quality</small>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Transport</span>
+              <h3>Bluetooth &amp; Wi-Fi Direct</h3>
+              <p>Direct phone-to-phone connections without routers, towers, or mobile data—showing the active link.</p>
+            </div>
+          </article>
+
+          <!-- 5. FULL-DUPLEX (4 cols): Full-Duplex Phone Mode -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-visual bento-visual--center" aria-hidden="true">
+              <div class="duplex-viz">
+                <span class="duplex-node">A</span>
+                <div class="duplex-lanes">
+                  <span class="duplex-lane duplex-lane--top"><i></i></span>
+                  <span class="duplex-lane duplex-lane--bot"><i></i></span>
+                </div>
+                <span class="duplex-node duplex-node--teal">B</span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Two-Way Call</span>
+              <h3>Full-Duplex Phone Mode</h3>
+              <p>Supports both turn-based walkie-talkie talks and full-duplex two-way phone conversations.</p>
+            </div>
+          </article>
+
+          <!-- 6. SOS (5 cols): Emergency Alerts (SOS) -->
+          <article class="bento-card bento-card--sos bento-span-5">
+            <div class="bento-visual bento-visual--center" aria-hidden="true">
+              <div class="sos-beacon">
+                <span class="sos-beacon__pulse"></span>
+                <span class="sos-beacon__core">SOS</span>
+              </div>
+              <span class="sos-tag">Priority Alert &middot; Max-Volume Notice</span>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker bento-kicker--red">Safety</span>
+              <h3>Emergency Alerts (SOS)</h3>
+              <p>High-priority broadcast alerts designed for urgent delivery and max-volume playback within Android audio-focus and safety rules.</p>
+            </div>
+          </article>
+
+          <!-- 7. RELIABILITY (7 cols): Text-First Reliable Delivery -->
+          <article class="bento-card bento-card--packet bento-span-7">
+            <div class="bento-visual bento-visual--packet" aria-hidden="true">
+              <div class="pkt-track">
+                <div class="pkt-phone">Sender</div>
+                <div class="pkt-wire">
+                  <span class="pkt-pill">seq #14 &middot; te &middot; CRC</span>
+                </div>
+                <div class="pkt-phone pkt-phone--ok">ACK &#10003;</div>
+              </div>
+              <div class="pkt-meta">
+                <span>ACK Receipts</span>
+                <span>Bounded Retries</span>
+                <span>Duplicate Guard</span>
+                <span>Ordered Sequence</span>
+                <span>Integrity Tag</span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Bandwidth-Smart Protocol</span>
+              <h3>Text-First Reliable Delivery</h3>
+              <p>Sends compact structured text packets instead of continuous raw audio—saving bandwidth and recovering cleanly from weak wireless links.</p>
+            </div>
+          </article>
+
+          <!-- 8. FLOOR CONTROL (4 cols) -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-visual bento-visual--compact" aria-hidden="true">
+              <div class="lock-pill">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Arjun speaking &middot; Turn locked</span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Group Mode</span>
+              <h3>Shared Floor Control</h3>
+              <p>Lease-based turn lock keeps one speaker at a time and prevents stale locks after unexpected disconnects.</p>
+            </div>
+          </article>
+
+          <!-- 9. TRANSCRIPT (4 cols) -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-visual bento-visual--compact" aria-hidden="true">
+              <div class="mini-bubbles">
+                <span class="mb mb--teal" lang="te">తెలుగు &middot; నమస్కారం!</span>
+                <span class="mb mb--blue" lang="hi">हिन्दी &middot; सुरक्षित हैं</span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker">Original Script</span>
+              <h3>Live Multilingual Transcript</h3>
+              <p>Preserves speaker, original language tag, timestamp, and non-blocking TTS playback so text is never lost.</p>
+            </div>
+          </article>
+
+          <!-- 10. PRIVACY (4 cols) -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-visual bento-visual--compact" aria-hidden="true">
+              <div class="shield-pill">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                <span>Accept-Only Pairing &middot; Local</span>
+              </div>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-kicker bento-kicker--green">Security</span>
+              <h3>Privacy &amp; Consent Pairing</h3>
+              <p>Connects only with explicitly accepted peers, validates packet contents, and lets you end any session instantly.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive App Preview -->
+    <section class="section section--alt" id="preview">
+      <div class="container">
+        <div class="preview-layout">
+          <div class="preview-copy">
+            <span class="section-kicker">Interactive Preview</span>
+            <h2 class="section-title">Experience the Android UI</h2>
+            <p class="section-sub">Try the core iTantra flows right here in your browser—simulated locally to mirror the
+              Android APK screens.</p>
+
+            <div class="preview-controls">
+              <div class="control-group">
+                <label class="control-label">Screen</label>
+                <div class="segmented" role="tablist" aria-label="App screen selector">
+                  <button type="button" class="seg-btn active" data-screen="talk" id="btnScreenTalk">Connected
+                    Talk</button>
+                  <button type="button" class="seg-btn" data-screen="discover" id="btnScreenDiscover">Radial
+                    Discovery</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label">Transport</label>
+                <div class="segmented" role="group" aria-label="Transport selector">
+                  <button type="button" class="seg-btn active" data-transport="Wi-Fi Direct" id="btnWifi">Wi-Fi
+                    Direct</button>
+                  <button type="button" class="seg-btn" data-transport="Bluetooth" id="btnBt">Bluetooth</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label">Try quick actions</label>
+                <div class="action-chips">
+                  <button type="button" class="chip" id="btnSimulateLock">Simulate Floor Occupied</button>
+                  <button type="button" class="chip chip--red" id="btnSimulateSos">Trigger SOS Alert</button>
+                  <button type="button" class="chip" id="btnResetSim">Reset Demo</button>
+                </div>
+              </div>
+
+              <p class="preview-note">
+                <strong>Note:</strong> This is a browser UI simulation (no real Bluetooth/Wi-Fi Direct or local model
+                inference). On Android, hold <strong>PUSH TO TALK</strong>—you can press &amp; hold the circular button
+                here too.
+              </p>
+            </div>
+          </div>
+
+          <div class="preview-phone-wrap">
+            <div class="phone-frame phone-frame--interactive" id="interactivePhone">
+              <div class="phone-punch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <!-- App Top Bar -->
+                <div class="app-topbar">
+                  <div class="app-brand">
+                    <svg viewBox="0 0 40 44" width="18" height="20" fill="none" aria-hidden="true">
+                      <path d="M8 11.5C15.2 4.8 24.8 4.8 32 11.5" stroke="#22D3EE" stroke-width="3.4"
+                        stroke-linecap="round" />
+                      <path d="M12.5 16.5C16.8 12.6 23.2 12.6 27.5 16.5" stroke="#22D3EE" stroke-width="3.4"
+                        stroke-linecap="round" />
+                      <circle cx="20" cy="21" r="3.1" fill="#22D3EE" />
+                      <rect x="16.8" y="26.5" width="6.4" height="14" rx="3.2" fill="#1D7BFF" />
+                    </svg>
+                    <span>iTantra</span>
+                  </div>
+                  <div class="app-transport-icons">
+                    <span class="mini-icon" id="simIconBt" title="Bluetooth">
+                      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5" />
+                      </svg>
+                    </span>
+                    <span class="mini-icon mini-icon--active" id="simIconWifi" title="Wi-Fi Direct">
+                      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                        <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                        <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                        <line x1="12" y1="20" x2="12.01" y2="20" />
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Connection Status Pill -->
+                <div class="app-conn-pill" id="simConnPill">
+                  <span class="status-dot status-dot--live" id="simConnDot"></span>
+                  <span id="simTransportLabel">Wi-Fi Direct</span>
+                  <span class="sep">|</span>
+                  <span class="sig-bars sig-bars--4" id="simSigBars"
+                    aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                  <span id="simSigText">Est. 92%</span>
+                  <span class="sep">|</span>
+                  <span class="badge-green" id="simSigBadge">Strong</span>
+                </div>
+
+                <!-- SOS Emergency Banner (Hidden by default) -->
+                <div class="sos-banner" id="simSosBanner" hidden>
+                  <div>
+                    <strong>SOS EMERGENCY ALERT</strong>
+                    <small>Priority delivery &middot; Max-volume playback notice</small>
+                  </div>
+                  <button type="button" id="btnDismissSos" class="sos-dismiss">Dismiss</button>
+                </div>
+
+                <!-- TALK SCREEN -->
+                <div class="sim-view" id="viewTalk">
+                  <div class="app-mode-switch" role="group" aria-label="Communication mode">
+                    <button type="button" class="mode-tab active" data-mode="walkie"
+                      id="modeWalkie">Walkie-Talkie</button>
+                    <button type="button" class="mode-tab" data-mode="duplex" id="modeDuplex">Full-Duplex</button>
+                  </div>
+
+                  <div class="app-peers" id="simPeers">
+                    <div class="peer" data-peer="Dhanush">
+                      <span class="peer__avatar peer__avatar--a">D</span>
+                      <span class="peer__name">Dhanush</span>
+                      <span class="peer__sig">Est. 88%</span>
+                    </div>
+                    <div class="peer peer--you" data-peer="You" id="peerYou">
+                      <span class="peer__avatar peer__avatar--b">Y</span>
+                      <span class="peer__name">You</span>
+                      <span class="peer__badge" id="peerYouBadge">Ready</span>
+                    </div>
+                    <div class="peer" data-peer="Laksh" id="peerLaksh">
+                      <span class="peer__avatar peer__avatar--c">L</span>
+                      <span class="peer__name">Laksh</span>
+                      <span class="peer__sig peer__sig--amber">Est. 74%</span>
+                    </div>
+                  </div>
+
+                  <div class="sim-ptt-area">
+                    <div class="wave wave--left" id="simWaveL" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                    <div class="ptt-ring" id="simPttRing">
+                      <button type="button" class="ptt-btn" id="simPttBtn" aria-label="Hold to simulate Push to Talk">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                          <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                          <line x1="12" y1="19" x2="12" y2="23" />
+                          <line x1="8" y1="23" x2="16" y2="23" />
+                        </svg>
+                        <strong id="simPttTitle">PUSH TO TALK</strong>
+                        <small id="simPttSub">Hold to speak</small>
+                      </button>
+                    </div>
+                    <div class="wave wave--right" id="simWaveR" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                  </div>
+
+                  <div class="floor-banner" id="simFloorBanner">
+                    <span id="simFloorText">Walkie-Talkie &middot; Only one speaker holds the floor</span>
+                  </div>
+
+                  <div class="sim-transcript" id="simTranscript" aria-live="polite"></div>
+                </div>
+
+                <!-- DISCOVERY SCREEN -->
+                <div class="sim-view" id="viewDiscover" hidden>
+                  <p class="discover-hint">Tap a nearby Android device to send a pairing request</p>
+                  <div class="radar" id="simRadar">
+                    <div class="radar__ring radar__ring--1"></div>
+                    <div class="radar__ring radar__ring--2"></div>
+                    <div class="radar__ring radar__ring--3"></div>
+                    <div class="radar__sweep"></div>
+                    <div class="radar__center">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="2" />
+                        <path d="M16.24 7.76a6 6 0 0 1 0 8.49" />
+                        <path d="M7.76 16.24a6 6 0 0 1 0-8.49" />
+                      </svg>
+                      <span>Scanning</span>
+                    </div>
+                    <button type="button" class="radar-node radar-node--1" data-device="Arjun's Pixel">
+                      <span class="radar-node__dot"></span>
+                      <strong>Arjun</strong>
+                      <small class="node-state">Available</small>
+                    </button>
+                    <button type="button" class="radar-node radar-node--2" data-device="Dhanush's Phone">
+                      <span class="radar-node__dot radar-node__dot--connected"></span>
+                      <strong>Dhanush</strong>
+                      <small class="node-state">Connected</small>
+                    </button>
+                    <button type="button" class="radar-node radar-node--3" data-device="Meera's OnePlus">
+                      <span class="radar-node__dot radar-node__dot--amber"></span>
+                      <strong>Meera</strong>
+                      <small class="node-state">Weak est.</small>
+                    </button>
+                  </div>
+
+                  <div class="pair-prompt" id="pairPrompt" hidden>
+                    <div>
+                      <strong id="pairPromptTitle">Request sent</strong>
+                      <small id="pairPromptDesc">Waiting for recipient to accept...</small>
+                    </div>
+                    <div class="pair-prompt__btns" id="pairPromptBtns">
+                      <button type="button" class="pair-btn pair-btn--accept" id="btnPairAccept">Accept</button>
+                      <button type="button" class="pair-btn pair-btn--reject" id="btnPairReject">Reject</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Phone Footer Bar -->
+                <div class="app-footer-bar">
+                  <span class="conn-summary" id="simFooterStatus"><span
+                      class="status-dot status-dot--live"></span>Connected &middot; 3 Peers</span>
+                  <button type="button" class="sos-pill" id="phoneSosBtn">SOS Alert</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Architecture Flow</span>
+          <h2 class="section-title">How iTantra Works Offline</h2>
+          <p class="section-sub">Speech never leaves the phone as continuous raw audio. Only compact recognized text
+            with language metadata travels over the local link.</p>
+        </div>
+
+        <div class="flowchart" role="img" aria-label="iTantra offline workflow flowchart from speaker phone through local wireless transport to receiving phones">
+          <!-- Swimlane Row -->
+          <div class="fc-grid">
+            <!-- LANE 1: SPEAKER PHONE -->
+            <div class="fc-lane fc-lane--sender">
+              <div class="fc-lane__head">
+                <span class="fc-lane__dot fc-lane__dot--cyan"></span>
+                <span>1. Speaker Phone</span>
+                <small>On-Device</small>
+              </div>
+
+              <div class="fc-nodes">
+                <div class="fc-node">
+                  <span class="fc-node__icon fc-icon--cyan">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+                  </span>
+                  <div>
+                    <strong>Push-to-Talk &amp; Mic Capture</strong>
+                    <small>Records voice while button is held</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node">
+                  <span class="fc-node__icon fc-icon--blue">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h3l2-6 4 12 3-8 2 2h6"/></svg>
+                  </span>
+                  <div>
+                    <strong>VAD &amp; Speech Segmentation</strong>
+                    <small>Detects speech &amp; sentence boundaries</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node">
+                  <span class="fc-node__icon fc-icon--teal">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
+                  </span>
+                  <div>
+                    <strong>Offline STT Engine</strong>
+                    <small>Converts speech to text locally</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node">
+                  <span class="fc-node__icon fc-icon--cyan">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  </span>
+                  <div>
+                    <strong>Language ID &amp; Routing</strong>
+                    <small>Tags original Indian language code</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node fc-node--highlight">
+                  <span class="fc-node__icon fc-icon--blue">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                  </span>
+                  <div>
+                    <strong>Compact Text Packet</strong>
+                    <small class="fc-mono">id &middot; seq &middot; lang &middot; sender &middot; integrity</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CONNECTOR: SENDER -> TRANSPORT -->
+            <div class="fc-bridge-arrow" aria-hidden="true">
+              <span class="fc-bridge-label">Text only<br/>(no audio)</span>
+              <div class="fc-h-line"><i></i></div>
+            </div>
+
+            <!-- LANE 2: OFFLINE WIRELESS TRANSPORT -->
+            <div class="fc-hub">
+              <div class="fc-lane__head fc-lane__head--center">
+                <span class="fc-lane__dot fc-lane__dot--teal"></span>
+                <span>2. Local Wireless Link</span>
+              </div>
+
+              <div class="fc-hub-core">
+                <div class="fc-hub-ring" aria-hidden="true"></div>
+                <span class="fc-hub-icon">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+                </span>
+                <strong>Bluetooth /<br/>Wi-Fi Direct</strong>
+                <span class="fc-no-net">Zero Internet &middot; Zero Cloud</span>
+              </div>
+
+              <div class="fc-chips">
+                <span>ACK Receipts</span>
+                <span>Retries</span>
+                <span>Deduplication</span>
+                <span>Ordered Delivery</span>
+                <span>Floor Lock</span>
+              </div>
+            </div>
+
+            <!-- CONNECTOR: TRANSPORT -> RECEIVERS -->
+            <div class="fc-bridge-arrow" aria-hidden="true">
+              <span class="fc-bridge-label">Broadcast<br/>to peers</span>
+              <div class="fc-h-line"><i></i></div>
+            </div>
+
+            <!-- LANE 3: RECEIVING PHONES -->
+            <div class="fc-lane fc-lane--receiver">
+              <div class="fc-lane__head">
+                <span class="fc-lane__dot fc-lane__dot--green"></span>
+                <span>3. Receiving Phones</span>
+                <small>On-Device</small>
+              </div>
+
+              <div class="fc-peers-fan">
+                <span class="fc-peer-pill"><i class="status-dot status-dot--live"></i>Peer A</span>
+                <span class="fc-peer-pill"><i class="status-dot status-dot--live"></i>Peer B</span>
+                <span class="fc-peer-pill"><i class="status-dot status-dot--live"></i>Peer C</span>
+              </div>
+
+              <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+              <div class="fc-nodes">
+                <div class="fc-node">
+                  <span class="fc-node__icon fc-icon--green">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                  </span>
+                  <div>
+                    <strong>Packet Validation</strong>
+                    <small>Verifies integrity, order &amp; duplicates</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node">
+                  <span class="fc-node__icon fc-icon--blue">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </span>
+                  <div>
+                    <strong>Transcript UI Display</strong>
+                    <small>Shows sender, language &amp; status</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node fc-node--teal-highlight">
+                  <span class="fc-node__icon fc-icon--teal">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  </span>
+                  <div>
+                    <strong>Local Offline TTS</strong>
+                    <small>Speaks aloud in original language</small>
+                  </div>
+                </div>
+
+                <div class="fc-v-arrow" aria-hidden="true"><span></span></div>
+
+                <div class="fc-node fc-node--sos">
+                  <span class="fc-node__icon fc-icon--red">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  </span>
+                  <div>
+                    <strong>Emergency SOS Bypass</strong>
+                    <small>Priority alert &amp; max-volume notice</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Return Feedback Loop -->
+          <div class="fc-return" aria-hidden="true">
+            <span class="fc-return__arrow">&larr;</span>
+            <span class="fc-return__line"></span>
+            <span class="fc-return__badge">ACK Delivery Confirmation &amp; Speaking Turn (Floor) Release &rarr; Next Speaker</span>
+            <span class="fc-return__line"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Target Indian Languages — One Voice. Ten Languages. -->
+    <section class="section lang-showcase" id="languages">
+      <div class="lang-bg-wave" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head lang-head">
+          <div class="lang-kicker-row">
+            <span class="lang-kicker-line" aria-hidden="true"></span>
+            <span class="section-kicker">Multilingual Design</span>
+            <span class="lang-kicker-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-title lang-title">ONE VOICE. <span>TEN LANGUAGES.</span></h2>
+          <p class="section-sub lang-sub">From Telugu to Punjabi, iTantra brings Indian languages together through
+            on-device speech recognition and synthesis &mdash; without internet connectivity.</p>
+        </div>
+
+        <div class="voice-hub" aria-label="iTantra ten Indian languages hub">
+          <!-- Desktop Curved Fiber-Optic Wires + Dotted India Map Silhouette -->
+          <svg class="voice-hub__svg" viewBox="0 0 1100 460" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <pattern id="indiaDots" width="7" height="7" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.25" fill="#22D3EE" opacity="0.45" />
+              </pattern>
+              <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32" />
+                <stop offset="55%" stop-color="#1D7BFF" stop-opacity="0.1" />
+                <stop offset="100%" stop-color="#040812" stop-opacity="0" />
+              </radialGradient>
+              <filter id="neonLine" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="2.5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Soft ambient center glow -->
+            <circle cx="550" cy="230" r="195" fill="url(#hubGlow)" />
+
+            <!-- Stylized dotted India map silhouette centered behind the orb -->
+            <path d="M510 52 L530 46 L552 54 L568 78 L560 98 L585 118 L612 136 L632 132 L660 144 L676 164 L662 184 L640 180 L628 202 L610 218 L592 252 L578 286 L562 326 L550 364 L538 386 L526 364 L514 328 L502 288 L482 252 L462 232 L442 212 L434 190 L452 178 L466 154 L478 128 L496 104 L494 74 Z"
+                  fill="url(#indiaDots)" stroke="#22D3EE" stroke-width="0.9" stroke-opacity="0.22" />
+
+            <!-- Faint concentric orbit rings -->
+            <circle cx="550" cy="230" r="136" stroke="#22D3EE" stroke-opacity="0.16" stroke-dasharray="3 6" />
+            <circle cx="550" cy="230" r="172" stroke="#22D3EE" stroke-opacity="0.1" />
+
+            <!-- LEFT 5 CURVED CONNECTOR PATHS -->
+            <path id="wireL1" d="M454 202 C382 140, 326 46, 224 46" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+            <path id="wireL2" d="M446 216 C374 192, 322 138, 224 138" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+            <path id="wireL3" d="M442 230 C370 230, 304 230, 224 230" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.78" filter="url(#neonLine)" />
+            <path id="wireL4" d="M446 244 C374 268, 322 322, 224 322" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+            <path id="wireL5" d="M454 258 C382 320, 326 414, 224 414" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+
+            <!-- RIGHT 5 CURVED CONNECTOR PATHS -->
+            <path id="wireR1" d="M646 202 C718 140, 774 46, 876 46" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+            <path id="wireR2" d="M654 216 C726 192, 778 138, 876 138" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+            <path id="wireR3" d="M658 230 C730 230, 796 230, 876 230" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.78" filter="url(#neonLine)" />
+            <path id="wireR4" d="M654 244 C726 268, 778 322, 876 322" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+            <path id="wireR5" d="M646 258 C718 320, 774 414, 876 414" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.72" filter="url(#neonLine)" />
+
+            <!-- Animated traveling signal sparks along wires -->
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="2.8s" repeatCount="indefinite" begin="0s"><mpath href="#wireL1" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="3.1s" repeatCount="indefinite" begin="0.5s"><mpath href="#wireL2" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="2.6s" repeatCount="indefinite" begin="1.1s"><mpath href="#wireL3" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="3.0s" repeatCount="indefinite" begin="0.2s"><mpath href="#wireL4" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0.8s"><mpath href="#wireL5" /></animateMotion></circle>
+
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="2.9s" repeatCount="indefinite" begin="0.3s"><mpath href="#wireR1" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0.9s"><mpath href="#wireR2" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="2.7s" repeatCount="indefinite" begin="0.1s"><mpath href="#wireR3" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="3.0s" repeatCount="indefinite" begin="0.6s"><mpath href="#wireR4" /></animateMotion></circle>
+            <circle r="3.4" fill="#E0F2FE" filter="url(#neonLine)"><animateMotion dur="2.8s" repeatCount="indefinite" begin="1.2s"><mpath href="#wireR5" /></animateMotion></circle>
+
+            <!-- glowing terminal endpoint dots -->
+            <circle cx="224" cy="46" r="4" fill="#22D3EE" /><circle cx="224" cy="138" r="4" fill="#22D3EE" />
+            <circle cx="224" cy="230" r="4" fill="#22D3EE" /><circle cx="224" cy="322" r="4" fill="#22D3EE" />
+            <circle cx="224" cy="414" r="4" fill="#22D3EE" />
+            <circle cx="876" cy="46" r="4" fill="#22D3EE" /><circle cx="876" cy="138" r="4" fill="#22D3EE" />
+            <circle cx="876" cy="230" r="4" fill="#22D3EE" /><circle cx="876" cy="322" r="4" fill="#22D3EE" />
+            <circle cx="876" cy="414" r="4" fill="#22D3EE" />
+          </svg>
+
+          <!-- LEFT 5 LANGUAGE CAPSULES -->
+          <div class="voice-col voice-col--left">
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Charminar (Telugu) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 34V12l2-4 2 4v22M27 34V12l2-4 2 4v22M13 21h14M13 16h14M13 26h14M16 34v-5a4 4 0 0 1 8 0v5M7 34h26" />
+                  <path d="M11 8V6M29 8V6M17 16v-3M23 16v-3" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="te">తెలుగు</strong><small>Telugu</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- India Gate (Hindi) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 34h24M10 34V14h20v20M16 34V22a4 4 0 0 1 8 0v12M8 14h24M12 14v-3h16v3M15 11V9h10v2" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="hi">हिन्दी</strong><small>Hindi</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Howrah Bridge (Bengali) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 27h32M6 31c3-1 6 1 9 0s6 1 9 0 6 1 9 0" />
+                  <path d="M10 27V14M30 27V14M10 14c6 8 14 8 20 0M10 14L4 27M30 14l6 13M15 20v7M20 21v6M25 20v7" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="bn">বাংলা</strong><small>Bengali</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Gateway of India (Marathi) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 34h28M8 34V16h24v18M15 34V23a5 5 0 0 1 10 0v11" />
+                  <path d="M14 16v-3a6 3 0 0 1 12 0v3M8 16v-3l2-2 2 2v3M28 16v-3l2-2 2 2v3" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="mr">मराठी</strong><small>Marathi</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Temple Domes (Gujarati) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 33h28M8 33V24h24v9M16 24c0-7 4-13 4-13s4 6 4 13M9 24c0-4 3-8 3-8s3 4 3 8M25 24c0-4 3-8 3-8s3 4 3 8" />
+                  <path d="M20 11V8M12 16v-2M28 16v-2M17 33v-5a3 3 0 0 1 6 0v5" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="gu">ગુજરાતી</strong><small>Gujarati</small></span>
+            </div>
+          </div>
+
+          <!-- CENTER GLOWING iTantra ORB -->
+          <div class="voice-orb-wrap">
+            <div class="voice-orb">
+              <div class="voice-orb__ring" aria-hidden="true"></div>
+              <svg class="voice-orb__mic" viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
+                <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/>
+              </svg>
+              <div class="voice-orb__wave" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <strong class="voice-orb__brand">iTantra</strong>
+            </div>
+          </div>
+
+          <!-- RIGHT 5 LANGUAGE CAPSULES -->
+          <div class="voice-col voice-col--right">
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Gopuram Temple Tower (Tamil) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 34h22M11 34l2-6h14l2 6M13 28l1.5-5h11l1.5 5M14.5 23l1.5-5h8l1.5 5M16 18l1.5-5h5l1.5 5M17.5 13l2.5-5 2.5 5M18 34v-4h4v4" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="ta">தமிழ்</strong><small>Tamil</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Hampi Stone Chariot (Kannada) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 29h24M10 29V18h20v11M12 18l8-8 8 8M15 29v-7M20 29v-7M25 29v-7M8 18h24" />
+                  <circle cx="13" cy="31.5" r="2.6" /><circle cx="27" cy="31.5" r="2.6" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="kn">ಕನ್ನಡ</strong><small>Kannada</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Backwaters & Palms (Malayalam) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 29h26l-4 4H11l-4-4zM6 35c4-1 8 1 14 0s10 1 14 0" />
+                  <path d="M16 29c0-7-2-13-4-16M25 29c0-6 2-11 4-14" />
+                  <path d="M12 13c-3 0-5 2-6 4M12 13c-2-2-4-2-6-1M12 13c2-2 5-2 7 0M29 15c2-1 5 0 6 2M29 15c-2-2-4-2-6 0" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="ml">മലയാളം</strong><small>Malayalam</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Golden Temple (Punjabi) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 33h28M9 33V21h22v12M14 21c0-6 6-11 6-11s6 5 6 11M20 10V7" />
+                  <path d="M9 21v-3a2.5 2.5 0 0 1 5 0v3M26 21v-3a2.5 2.5 0 0 1 5 0v3M17 33v-6a3 3 0 0 1 6 0v6" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="pa">ਪੰਜਾਬੀ</strong><small>Punjabi</small></span>
+            </div>
+
+            <div class="lang-cap">
+              <span class="lang-cap__icon" aria-hidden="true">
+                <!-- Konark Sun Wheel (Odia) -->
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="20" cy="20" r="12" /><circle cx="20" cy="20" r="3.5" />
+                  <path d="M20 8v8.5M20 23.5V32M8 20h8.5M23.5 20H32M11.5 11.5l6 6M22.5 22.5l6 6M28.5 11.5l-6 6M17.5 22.5l-6 6" />
+                </svg>
+              </span>
+              <span class="lang-cap__text"><strong lang="or">ଓଡ଼ିଆ</strong><small>Odia</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom subtle symmetrical waveform divider -->
+        <div class="lang-footer-wave" aria-hidden="true">
+          <span class="lfw-line"></span>
+          <div class="lfw-bars">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <span class="lfw-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Setup & Download APK -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="steps-row">
+          <div class="quick-step">
+            <span class="quick-step__idx">1</span>
+            <div>
+              <h3>Install the APK</h3>
+              <p>Install iTantra on two or more Android phones with local speech models present.</p>
+            </div>
+          </div>
+          <div class="quick-step">
+            <span class="quick-step__idx">2</span>
+            <div>
+              <h3>Go Offline</h3>
+              <p>Disable mobile data and Wi-Fi internet—keep only Bluetooth or Wi-Fi Direct enabled.</p>
+            </div>
+          </div>
+          <div class="quick-step">
+            <span class="quick-step__idx">3</span>
+            <div>
+              <h3>Discover &amp; Talk</h3>
+              <p>Pick a nearby device, accept the connection request, hold PTT, and start speaking.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="download-card">
+          <div class="download-card__left">
+            <div class="android-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="#3DDC84">
+                <path
+                  d="M17.523 15.341a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5m-11.046 0a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5m11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152L17.137 8.95a11.79 11.79 0 0 0-5.137-1.158c-1.857 0-3.612.416-5.137 1.158L4.84 5.446a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.688 11.186.343 14.658 0 18.761h24c-.344-4.103-2.688-7.575-6.118-9.44" />
+              </svg>
+            </div>
+            <div>
+              <h2>Download the iTantra APK</h2>
+              <p id="apkMetaLine">Start communicating offline, today. &middot; Android APK</p>
+            </div>
+          </div>
+
+          <a href="#download" class="btn btn--primary btn--lg js-download-trigger" id="primaryDownloadBtn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download APK</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification (used when APK URL is not yet configured) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+  <script type="module" src="firebase-init.js"></script>
+</body>
+
+</html>
