@@ -2,11 +2,14 @@
    iTantra — Single-Page Interactive Preview & APK Config
    ============================================ */
 
-// Update this single object when your APK release is ready.
+// APK download hosted via GitHub Releases (609 MB exceeds GitHub's 100 MB git push limit).
+// Upload iTantra-v1.1.0.apk to a GitHub Release tagged "v1.1.0" on saisanjaysuresh/iTantra_web.
 const APK_CONFIG = {
-  downloadUrl: "", // Example: "/downloads/itantra.apk" or a GitHub Release URL
-  version: "Preview Build",
-  minAndroid: "Android",
+  downloadUrl: "https://github.com/saisanjaysuresh/iTantra_web/releases/download/v1.1.0/iTantra-v1.1.0.apk",
+  fileName: "iTantra-v1.1.0.apk",
+  version: "v1.1.0",
+  size: "609 MB",
+  minAndroid: "Android APK",
 };
 
 const SAMPLE_MESSAGES = [
@@ -38,17 +41,17 @@ function showToast(message) {
 // ---------- APK Download Wiring ----------
 const apkMetaLine = $("apkMetaLine");
 if (APK_CONFIG.downloadUrl) {
-  apkMetaLine.textContent = `Start communicating offline, today. · ${APK_CONFIG.minAndroid} · ${APK_CONFIG.version}`;
+  apkMetaLine.textContent = `Start communicating offline, today. · ${APK_CONFIG.minAndroid} · ${APK_CONFIG.version} · ${APK_CONFIG.size}`;
 }
 
 document.querySelectorAll(".js-download-trigger").forEach((el) => {
+  if (APK_CONFIG.downloadUrl && el.tagName === "A") {
+    el.setAttribute("href", APK_CONFIG.downloadUrl);
+    el.setAttribute("download", APK_CONFIG.fileName || "iTantra.apk");
+    el.setAttribute("rel", "noopener noreferrer");
+    return;
+  }
   el.addEventListener("click", (e) => {
-    if (APK_CONFIG.downloadUrl) {
-      e.preventDefault();
-      window.open(APK_CONFIG.downloadUrl, "_blank", "noopener,noreferrer");
-      return;
-    }
-    // If clicking top nav button while placeholder, let it smoothly scroll to #download AND show helpful toast
     if (el.id === "primaryDownloadBtn") {
       e.preventDefault();
     }
